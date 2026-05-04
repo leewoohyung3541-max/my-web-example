@@ -1,0 +1,16 @@
+/* 카페 테마 설정 */
+body { font-family: 'Pretendard', sans-serif; margin: 0; padding: 0; background-color: #ffffff; color: #424242; line-height: 2.3; }
+
+/* 네비게이션: 커피 바 느낌 */
+nav { background: #969696; padding: 40px; text-align: center; position: sticky; top: 0; z-index: 1000; display: flex; flex-wrap: wrap; justify-content: center; }
+nav a { color: #ffffff; margin: 5px 15px; text-decoration: none; font-weight: bold; }
+nav a:hover { color: #ffff00; }
+
+/* 컨테이너 */
+.container { width: 90%; max-width: 800px; margin: 2rem auto; padding: 2rem; background: white; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+
+h1, h2 { color: #686868; text-align: center; }
+img { width: 100%; border-radius: 20px; margin-bottom: 20px; }
+
+/* 푸터 */
+footer { text-align: center; padding: 1rem; font-size: 0.8rem; color: #6f6f6f; }
